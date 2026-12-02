@@ -26,7 +26,7 @@ function startTimer() {
 // Дата для входа в секретный раздел: 03.07.2024
 function checkSecret() {
   const input = document.getElementById("secret-input").value.trim();
-  const correctDate = "03.07.2024";
+  const correctDate = "03.07.2022";
 
   if (input === correctDate) {
     document.getElementById("secret-section").classList.remove("hidden");
